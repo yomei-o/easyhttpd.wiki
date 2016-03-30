@@ -1,1 +1,1 @@
-Welcome to the easyhttpd wiki!
+Easyhttpd is a simple httpd written in C language.
