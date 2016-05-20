@@ -1,5 +1,3 @@
-# Easyhttpd 
-
 1. How to Compile
 
 * Simple HTTP Server
