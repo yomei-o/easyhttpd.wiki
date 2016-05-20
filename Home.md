@@ -6,3 +6,7 @@
 
 gcc easyhttpd.c
 
+* WebScoket Server
+
+gcc -DI_USE_WEBSOCKET easyhttpd.c easywebsocket.c
+
