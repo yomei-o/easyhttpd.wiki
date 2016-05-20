@@ -8,3 +8,12 @@ gcc easyhttpd.c
 
 gcc -DI_USE_WEBSOCKET easyhttpd.c easywebsocket.c
 
+* Simple HTTP Client
+
+gcc easyhttpclient.c
+
+* Simple Websocket Client
+
+gcc easywebsocketclient.c
+
+
