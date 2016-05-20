@@ -1,1 +1,8 @@
-Welcome to the easyhttpd wiki!
+# Easyhttpd 
+
+
+## How to Compile
+
+* Simple HTTP Server
+gcc easyhttpd.c
+
