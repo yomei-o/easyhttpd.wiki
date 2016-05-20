@@ -1,1 +1,0 @@
-Easyhttpd is a simple httpd written in C language.
